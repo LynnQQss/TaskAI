@@ -1,0 +1,14 @@
+# 依赖（体积大，应在每台机器上 npm install）
+node_modules/
+
+# 环境变量（勿提交 API Key）
+.env
+.env.local
+.env.*.local
+
+# 系统与编辑器
+.DS_Store
+*.log
+
+# 可选：若本地调试生成
+npm-debug.log*
